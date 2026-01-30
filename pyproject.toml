@@ -40,7 +40,7 @@ rep-geom-drift = "representation_geometry.drift:main"
 
 [dependency-groups]
 dev = [
-    "coverage==7.13.1",
+    "coverage==7.13.2",
     "invoke==2.2.1",
     "locust>=2.20.0",
     "mkdocs-material==9.7.1",
